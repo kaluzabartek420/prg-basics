@@ -1,13 +1,19 @@
-array1 = [6, 14, 48, 79, 98, 24, 31, 56, 80, 67]
-even1 = []
-odd1 = []
+arr = [7, 9, 2, 4, 5, 6]
+even = []
+odd = []
+array_separated = []
 
-for i in array1:
+for i in arr:
     if i % 2 == 0:
-        even1.append(i)
+        even.append(i)
     else:
-        odd1.append(i)
+        odd.append(i)
+for i in even:
+    array_separated.append(i)
+for i in odd:
+    array_separated.append(i)
 
-print("All numbers:", array1)
-print("Even numbers:", even1)
-print("Odd numbers:", odd1)
+print("arr =", arr)
+print("even =", even)
+print("odd =", odd)
+print("arr_separated =", array_separated)
